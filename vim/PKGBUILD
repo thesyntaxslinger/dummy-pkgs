@@ -1,0 +1,16 @@
+# Maintainer: Your Name <your.email@example.com>
+pkgname=vim-dummy
+pkgver=0.1
+pkgrel=1
+pkgdesc="A dummy package that provides vim"
+arch=('any')
+provides=('vim')
+conflicts=('vim')
+license=('GPL')
+build() {
+  :
+}
+package() {
+  mkdir -p "$pkgdir"
+}
+

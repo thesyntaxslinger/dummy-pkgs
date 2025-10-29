@@ -1,0 +1,11 @@
+pkgname=sudo-dummy
+pkgver=1.0
+pkgrel=1
+pkgdesc="Dummy sudo package that redirects to sudo-rs"
+arch=('any')
+provides=('sudo')
+conflicts=('sudo')
+
+package() {
+  install -Dm755 "$srcdir/sudo-wrapper.sh" "$pkgdir/usr/bin/sudo"
+}
